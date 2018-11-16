@@ -13,11 +13,11 @@ This will execute the converter in dbLoad.py. It converts the data in reviews.js
 
 ## **Django 101**
 
-View and edit the database at localhost:8000/admin
-
-* Username: admin
-
-* Password: 470
+To view and edit the database in chrome:
+* `python manage.py createsuperuser`
+* enter whatever credentials you need
+* start the server and visit localhost:8000/admin
+* log in using those credentials
 
 Check users at localhost:8000/app/
 
