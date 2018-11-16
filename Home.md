@@ -5,7 +5,7 @@ Welcome to the EatMyReview wiki!
 When you first start your Django instance, you'll need to initialize the database.
 Run `python manage.py migrate`
 
-*To load the data from reviews.json, run*
+**To load the data from reviews.json, run**
 * `python manage.py shell`
 * `exec(open('dbLoad.py').read())`
 
