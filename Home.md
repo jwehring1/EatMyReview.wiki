@@ -1,6 +1,7 @@
 Welcome to the EatMyReview wiki!
 
-**Database stuff**
+## **Database stuff**
+
 When you first start your Django instance, you'll need to initialize the database.
 Run `python manage.py migrate`
 
@@ -10,7 +11,7 @@ To load the data from reviews.json, run
 
 This will execute the parser in dbLoad.py, which is incomplete at the moment, but we're getting there. 
 
-**Django 101**
+## **Django 101**
 
 View and edit the database at localhost:8000/admin
 
