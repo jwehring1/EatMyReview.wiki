@@ -31,5 +31,5 @@ If you want to know how to Django, start with the first tutorial below.
 
 ## **Adding changes to Django SQL Database:**
 * Change your models (in models.py).
-* Run python manage.py makemigrations to create migrations for those changes
-* Run python manage.py migrate to apply those changes to the database.
+* Run `python manage.py makemigrations` to create migrations for those changes
+* Run `python manage.py migrate` to apply those changes to the database.
