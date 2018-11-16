@@ -1,5 +1,15 @@
 Welcome to the EatMyReview wiki!
 
+**Django 101**
+View and edit the database at localhost:8000/admin
+Username: admin
+Password: 470
+Check users at localhost:8000/app/
+I haven't gotten reviews linked to users yet, so don't worry that the reviews section is blank.
+
+Put new html pages in app/templates/app/
+If you want to know how to Django, start with the first tutorial below.
+
 Tutorials:
 * Polling app: https://docs.djangoproject.com/en/2.1/intro/tutorial01/
 * Creating pages: https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django/Home_page
