@@ -1,6 +1,7 @@
 Welcome to the EatMyReview wiki!
 
 **Django 101**
+
 View and edit the database at localhost:8000/admin
 Username: admin
 Password: 470
