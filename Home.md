@@ -4,9 +4,9 @@ Welcome to the EatMyReview wiki!
 
 View and edit the database at localhost:8000/admin
 
-Username: admin
+* Username: admin
 
-Password: 470
+* Password: 470
 
 Check users at localhost:8000/app/
 
