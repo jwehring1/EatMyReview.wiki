@@ -7,6 +7,7 @@ Run `python manage.py migrate`
 To load the data from reviews.json, run 
 * `python manage.py shell`
 * `exec(open('dbLoad.py').read())`
+
 This will execute the parser in dbLoad.py, which is incomplete at the moment, but we're getting there. 
 
 **Django 101**
