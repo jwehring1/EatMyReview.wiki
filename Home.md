@@ -19,10 +19,7 @@ To view and edit the database in chrome:
 * start the server and visit localhost:8000/admin
 * log in using those credentials
 
-Check users at localhost:8000/app/
-
-I haven't gotten reviews linked to users yet, so don't worry that the reviews section is blank.
-
+*For now* a full list of users can be found at localhost:8000/app/ 
 
 Put new html pages in app/templates/app/
 
