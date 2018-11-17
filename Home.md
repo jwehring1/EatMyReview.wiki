@@ -8,7 +8,10 @@ Calling `{% user.review_set.all%}` inside the html pages will find all reviews t
 ## **Database stuff**
 
 When you first start your Django instance, you'll need to initialize the database.
+
 Run `python manage.py migrate`
+
+* _If that doesn't work, run_ `python manage.py makemigrations`_, then try migrating again._
 
 **To load the data from reviews.json, run**
 * `python manage.py shell`
