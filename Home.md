@@ -21,7 +21,7 @@ Run `python manage.py migrate`
 
 This will execute the converter in dbLoad.py. It converts the data in reviews.json to something that Django can use. *It should take awhile.*
 
-## **How do I add functionality and stuff?**
+## **How do I add functionality?**
 
 You'll need to look at `GetMyReview/app/scripts.py` and `GetMyReview/app/views.py`
 
