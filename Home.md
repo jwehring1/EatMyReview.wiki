@@ -21,6 +21,15 @@ Run `python manage.py migrate`
 
 This will execute the converter in dbLoad.py. It converts the data in reviews.json to something that Django can use. *It should take awhile.*
 
+## **How do I add processing and scripts?**
+
+You'll need to look at `GetMyReview/app/scripts.py` and `GetMyReview/app/views.py`
+
+I set up an example script for sorting users by who has the most reviews. To add your own functions, you'll need to take three steps:
+* Add the function to `scripts.py`
+* Import it at the top of `views.py`
+* Call it where you need it in `views.py`
+
 ## **Django 101**
 
 To view and edit the database in chrome:
