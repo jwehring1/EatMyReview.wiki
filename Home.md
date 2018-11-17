@@ -11,7 +11,7 @@ When you first start your Django instance, you'll need to initialize the databas
 
 Run `python manage.py migrate`
 
-* _If that doesn't work, run_ `python manage.py makemigrations`_, then try migrating again._
+* If that doesn't work, run `python manage.py makemigrations` then try migrating again.
 
 **To load the data from reviews.json, run**
 * `python manage.py shell`
