@@ -5,6 +5,8 @@ The html code included in `GetMyReview/app/templates/site/menu.html` will be loa
 
 Calling `{% user.review_set.all%}` inside the html pages will find all reviews that point to `user`. 
 
+Put new html pages in app/templates/app/
+
 ## **Database stuff**
 
 When you first start your Django instance, you'll need to initialize the database.
@@ -28,8 +30,6 @@ To view and edit the database in chrome:
 * log in using those credentials
 
 *For now* a full list of users can be found at localhost:8000/app/ 
-
-Put new html pages in app/templates/app/
 
 If you want to know how to Django, start with the first tutorial below.
 
