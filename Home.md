@@ -1,6 +1,6 @@
 Welcome to the EatMyReview wiki!
 
-##**Front-End Stuff**
+## **Front-End Stuff**
 The html code included in `GetMyReview/app/templates/site/menu.html` will be loaded onto every page. If you need to make changes to the top menu bar or page CSS, do it there.
 
 Calling `{% user.review_set.all%}` inside the html pages will find all reviews that point to `user`. 
