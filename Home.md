@@ -40,6 +40,7 @@ To view and edit the database in chrome:
 * start the server and visit localhost:8000/admin
 * log in using those credentials
 
+# EXAMPLES
 **Create a user with user_id "asdf"**
 
 `bob = User(user_id="asdf")`
