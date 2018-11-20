@@ -32,6 +32,8 @@ I set up an example script for sorting users by who has the most reviews. To add
 
 ## **Django 101**
 
+Run the server using `python manage.py runserver` then visit `localhost:8000/app/` in your browser.
+
 To view and edit the database in chrome:
 * `python manage.py createsuperuser`
 * enter whatever credentials you need
