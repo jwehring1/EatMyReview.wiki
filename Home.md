@@ -41,23 +41,23 @@ To view and edit the database in chrome:
 * log in using those credentials
 
 ### EXAMPLES
-**Create a user with user_id "asdf"**
+* **Create a user with user_id "asdf"**
 
 `bob = User(user_id="asdf")`
 
-**Create a review for that user**
+* **Create a review for that user**
 
 `r = Review(user=bob, review_id="asdfsfsf", business_id="adfafafaf", stars=5, review_text="this place is gr8")`
 
-**Find bob using his user_id**
+* **Find bob using his user_id**
 
 `User.objects.filter(user_id="asdf")[0]`
 
-**Get all of bob's reviews**
+* **Get all of bob's reviews**
 
 `bob.review_set.all()`
 
-**print all user ids**
+* **print all user ids**
 
 `for user in User.objects.all():`
 
