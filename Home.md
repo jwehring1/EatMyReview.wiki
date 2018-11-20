@@ -36,7 +36,7 @@ Run the server using `python manage.py runserver` then visit `localhost:8000/app
 
 To view and edit the database in chrome:
 * `python manage.py createsuperuser`
-* enter whatever credentials you need
+* enter whatever credentials you want
 * start the server and visit localhost:8000/admin
 * log in using those credentials
 
