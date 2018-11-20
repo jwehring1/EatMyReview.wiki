@@ -40,7 +40,7 @@ To view and edit the database in chrome:
 * start the server and visit localhost:8000/admin
 * log in using those credentials
 
-# EXAMPLES
+### EXAMPLES
 **Create a user with user_id "asdf"**
 
 `bob = User(user_id="asdf")`
@@ -63,7 +63,6 @@ To view and edit the database in chrome:
 
 `print(user.user_id)`
 
-*For now* a full list of users can be found at localhost:8000/app/ 
 
 If you want to know how to Django, start with the first tutorial below.
 
