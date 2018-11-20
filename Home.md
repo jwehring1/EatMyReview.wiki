@@ -52,11 +52,15 @@ To view and edit the database in chrome:
 
 `User.objects.filter(user_id="asdf")[0]`
 
+**Get all of bob's reviews**
+
+`bob.review_set.all()`
+
 **print all user ids**
 
-`for user in User.objects.all():
+`for user in User.objects.all():`
 
-    print(user.user_id)`
+    `print(user.user_id)`
 
 *For now* a full list of users can be found at localhost:8000/app/ 
 
