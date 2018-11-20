@@ -41,16 +41,21 @@ To view and edit the database in chrome:
 * log in using those credentials
 
 **Create a user with user_id "asdf"**
+
 `bob = User(user_id="asdf")`
 
 **Create a review for that user**
+
 `r = Review(user=bob, review_id="asdfsfsf", business_id="adfafafaf", stars=5, review_text="this place is gr8")`
 
 **Find bob using his user_id**
+
 `User.objects.filter(user_id="asdf")[0]`
 
 **print all user ids**
+
 `for user in User.objects.all():
+
     print(user.user_id)`
 
 *For now* a full list of users can be found at localhost:8000/app/ 
