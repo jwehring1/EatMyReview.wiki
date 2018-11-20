@@ -50,8 +50,8 @@ To view and edit the database in chrome:
 `User.objects.filter(user_id="asdf")[0]`
 
 **print all user ids**
-```for user in User.objects.all():
-    print(user.user_id)```
+`for user in User.objects.all():
+    print(user.user_id)`
 
 *For now* a full list of users can be found at localhost:8000/app/ 
 
