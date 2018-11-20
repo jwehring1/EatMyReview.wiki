@@ -49,6 +49,8 @@ To view and edit the database in chrome:
 
 `r = Review(user=bob, review_id="asdfsfsf", business_id="adfafafaf", stars=5, review_text="this place is gr8")`
 
+* **Save bob to the database**
+`bob.save()`
 * **Find bob using his user_id**
 
 `User.objects.filter(user_id="asdf")[0]`
